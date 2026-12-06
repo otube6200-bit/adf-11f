@@ -1,0 +1,4 @@
+item.summon_raven.name=ADF-11F 레이븐 소환기
+item.tls_display.name=TLS 디스플레이 패널
+entity.raven.ADF11F_Raven.name=ADF-11F 레이븐
+entity.raven.ADF11F_UAV.name=레이븐 호위 UAV

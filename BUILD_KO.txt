@@ -1,0 +1,15 @@
+ADF-11F Raven v3 소스 빌드 안내
+
+필수 환경:
+- JDK 8
+- Minecraft Forge 1.7.10 MDK (10.13.4.1614)
+- ForgeGradle 1.2 호환 Gradle 환경
+
+빌드:
+1. 이 폴더를 작업 디렉터리에 압축 해제합니다.
+2. ForgeGradle 1.2가 지원되는 Gradle 환경에서 프로젝트를 엽니다.
+3. 의존성을 내려받은 뒤 gradlew build (또는 설치된 호환 Gradle의 build)를 실행합니다.
+4. build/libs 폴더의 결과 JAR를 Forge 1.7.10 클라이언트에서 시험합니다.
+
+주의:
+이 전달본은 소스 프로젝트입니다. 현재 전달 환경에서 Gradle이 설치되어 있지 않아 빌드 성공을 확인하지 못했습니다. 반드시 실제 Forge 개발환경에서 컴파일 및 게임 테스트를 수행하십시오.

@@ -1,0 +1,14 @@
+ADF-11F Raven v6 - 에셋 통합 안내
+
+포함 자산
+- COFFIN Cockpit: assets_3d/ADF11F_COFFIN_Cockpit/
+- Support UAV: assets_3d/Raven_Support_UAV/
+- TLS Inert Display: assets_3d/TLS_Inert_Display/
+
+형식
+- OBJ: 메시 형상
+- MTL: 재질 정의
+
+주의
+이 패키지에는 UAV와 TLS의 3D 외형 메시가 추가되었습니다. OBJ/MTL은 Forge 1.7.10의 기본 ModelRenderer가 직접 읽는 형식이 아니므로, 실제 게임 내 표시에는 별도의 OBJ 로더 또는 ModelRenderer 메시 변환 및 렌더러 연결 작업이 필요합니다. 이 ZIP만으로 렌더러 통합/게임 내 작동/컴파일이 검증되었다고 볼 수 없습니다.
+TLS는 비활성 장식 패널이며 발사·빔·조준·피해 기능을 포함하지 않습니다. UAV는 비전투 장식 동반기 외형입니다.
